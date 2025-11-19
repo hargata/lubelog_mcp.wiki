@@ -8,4 +8,4 @@ This app is provided as-is with no support, as there is no way we can potentiall
 
 This MCP server is designed for only one set of credentials injected via environment variables. This is an intentional design choice, auth flows in MCPs haven't been implemented properly across the board and the existing standards are shaky at best. DO NOT EXPOSE THE MCP SERVER INSTANCE TO THE INTERNET, THERE IS NO AUTH CLIENT-SIDE, ANYONE WHO CAN FIND YOUR MCP INSTANCE CAN WRITE DATA TO YOUR LUBELOGGER INSTANCE.
 
-Does this mean you have to spin up a new instance of the MCP server for every user who wishes to utilize AI features? Yes, that is what we intended. Do not submit a feature request to change this, it will be closed without explanation.
+Does this mean you have to spin up a new instance of the MCP server for every user who wishes to utilize AI features? Yes, that is what we intended. Do not submit a feature request to add client-side auth via OAuth, it will be closed without explanation.
