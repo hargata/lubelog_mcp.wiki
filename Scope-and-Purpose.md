@@ -14,4 +14,4 @@ Does this mean you have to spin up a new instance of the MCP server for every us
 
 ## Attachments in Records Created
 
-MCP doesn't support file transfers, the only way we have found to work is to convert the file bytes to base64, transmit to the MCP server and reconstruct the file, but this adds significant overhead and AI agents can sometimes hallucinate the base64 encoding. You can prompt the AI Agent to extract information from an image and create a record from said information, but the uploaded file will not be added as an attachment to the record.
+MCP doesn't support file transfers, the only way we have found to work is to convert the file bytes to base64, transmit to the MCP server and reconstruct the file, but this adds significant overhead and AI agents can sometimes hallucinate the base64 encoding, hence why it is better for us to not implement attachments. You can prompt the AI Agent to extract information from an image and create a record from said information, but the uploaded file will not be added as an attachment to the record.
