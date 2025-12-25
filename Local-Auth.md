@@ -4,7 +4,7 @@ Configure the MCP server with local auth if you want to have a single set of cre
 
 ## Security Concern
 
-If authentication is set at the local level, anyone who can find and reach your MCP server will have access to your LubeLogger instance. It is strongly recommended that this configuration is only used behind a VPN or LAN, do not expose this MCP server to the internet, and that you should only share access to this MCP server to users you trust.
+If authentication is set at the local level, anyone who can find and reach your MCP server will have access to your LubeLogger instance. It is strongly recommended that this configuration is only used behind a VPN or LAN, do not expose this MCP server to the internet, and that you should only share access to this MCP server to users you trust. If this exceeds your risk tolerance, you should instead configure the MCP server with [Header Auth](https://github.com/hargata/lubelog_mcp/wiki/Header-Auth)
 
 ## Choosing Credentials
 
