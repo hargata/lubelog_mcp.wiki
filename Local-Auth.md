@@ -10,7 +10,7 @@ If authentication is set at the local level, anyone who can find and reach your 
 
 For maximum convenience, you will want credentials that can access all vehicles(current and future) in the LubeLogger instance, so that every user who is using the MCP server can access their vehicles, which means more likely than not you will be using the Root User credentials. However, be advised that this does open up the possibility of someone accessing a vehicle they don't have access to if they were to login directly to the LubeLogger instance using their own credentials.
 
-## Getting Started
+## Installation and Configuration
 
 1. Clone [docker-compose.yml](https://github.com/hargata/lubelog_mcp/blob/main/docker-compose.yml) file
 2. Uncomment and fill in the environment variables `LUBELOG_INSTANCE`, `LUBELOG_USER`, and `LUBELOG_PASS`
